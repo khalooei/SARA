@@ -4,11 +4,14 @@
 ![Python](https://img.shields.io/badge/python-3.9%2B-blue)
 ![PyTorch](https://img.shields.io/badge/PyTorch-2.1%2B-ee4c2c)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![Paper](https://img.shields.io/badge/MLWA-10.1016%2Fj.mlwa.2026.101065-orange)](https://doi.org/10.1016/j.mlwa.2026.101065)
 [![Project page](https://img.shields.io/badge/project-page-19856a)](https://khalooei.github.io/SARA/)
 
 Official PyTorch implementation of **"Self-Adaptive Revisiting Awareness for Enhancing Robustness and
 Generalization in Classification Tasks"** by Mohammad Khalooei, Maryam Amirmazlaghani and Mohammad Mehdi
-Homayounpour.
+Homayounpour, published in **Machine Learning with Applications** (Elsevier), 2026,
+[doi:10.1016/j.mlwa.2026.101065](https://doi.org/10.1016/j.mlwa.2026.101065).
+Received 30 July 2026, revised 3 November 2026, accepted 8 November 2026, available online 11 December 2026.
 
 **Project page:** [khalooei.github.io/SARA](https://khalooei.github.io/SARA/), with an interactive demo of the
 correction and the main results.
@@ -280,14 +283,18 @@ pytest
 
 ## Citation
 
-If you use this code, please cite:
+If you use this code, please cite the paper:
 
 ```bibtex
-@misc{khalooei2026sara,
-  title  = {Self-Adaptive Revisiting Awareness for Enhancing Robustness and Generalization in Classification Tasks},
-  author = {Khalooei, Mohammad and Amirmazlaghani, Maryam and Homayounpour, Mohammad Mehdi},
-  year   = {2026},
-  howpublished = {\url{https://github.com/khalooei/SARA}}
+@article{khalooei2026sara,
+  title   = {Self-Adaptive Revisiting Awareness for Enhancing Robustness and Generalization in Classification Tasks},
+  author  = {Khalooei, Mohammad and Amirmazlaghani, Maryam and Homayounpour, Mohammad Mehdi},
+  journal = {Machine Learning with Applications},
+  pages   = {101065},
+  year    = {2026},
+  publisher = {Elsevier},
+  doi     = {10.1016/j.mlwa.2026.101065},
+  url     = {https://doi.org/10.1016/j.mlwa.2026.101065}
 }
 ```
 

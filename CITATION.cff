@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite it as below."
+message: "If you use this software, please cite the paper below."
 title: "SARA: Self-Adaptive Revisiting Awareness for Enhancing Robustness and Generalization in Classification Tasks"
 authors:
   - family-names: Khalooei
@@ -20,3 +20,21 @@ keywords:
   - robustness
   - data augmentation
   - deep learning
+doi: "10.1016/j.mlwa.2026.101065"
+preferred-citation:
+  type: article
+  title: "Self-Adaptive Revisiting Awareness for Enhancing Robustness and Generalization in Classification Tasks"
+  authors:
+    - family-names: Khalooei
+      given-names: Mohammad
+    - family-names: Amirmazlaghani
+      given-names: Maryam
+    - family-names: Homayounpour
+      given-names: Mohammad Mehdi
+  journal: "Machine Learning with Applications"
+  publisher:
+    name: Elsevier
+  year: 2026
+  start: 101065
+  doi: "10.1016/j.mlwa.2026.101065"
+  url: "https://doi.org/10.1016/j.mlwa.2026.101065"
